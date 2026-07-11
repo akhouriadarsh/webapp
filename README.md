@@ -1,7 +1,7 @@
 # webapp
 
 
-Author:  `Raushan Kumar Jha`
+Author:  `Adarsh Akhouri`
 
 - Web Application with different APIs functionalities
   - Create, Read and Update functionality to add, read and update user
